@@ -1,6 +1,6 @@
 # WeatherLink
 
-**Unofficial connector, not affiliated with Davis Instruments.** It brings
+**Unofficial connector.** It brings
 into Gladys the sensors of your **Davis** weather stations (Vantage Pro2,
 Vantage Vue, WeatherLink Live, WeatherLink Console, AirLink), read either
 through the **official WeatherLink API v2** (cloud) or directly on your local
@@ -153,6 +153,6 @@ Built after [astrandb/weatherlink](https://github.com/astrandb/weatherlink)
 [siku2/hass-weatherlink](https://github.com/siku2/hass-weatherlink) (MIT,
 Simon Berger) for the local API, two Home Assistant integrations: the routes,
 the field names and the conversions are ported to JavaScript. Their notices
-are in `THIRD_PARTY_NOTICES.md`. Davis, Vantage Pro2, Vantage Vue,
-WeatherLink and AirLink are trademarks of their owner; this connector is free
-and unofficial.
+are in `THIRD_PARTY_NOTICES.md`.
+
+Davis, Vantage Pro2, Vantage Vue, WeatherLink and AirLink, and the Davis logo, are trademarks of Davis Instruments Corp. This integration is unofficial and is not affiliated with Davis Instruments Corp., nor endorsed or sponsored by it. This connector is free.

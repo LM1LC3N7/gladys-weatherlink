@@ -159,6 +159,7 @@
     record when given. To confirm on a real station.
   - M5: a key or a secret with a character outside printable ASCII is
     "not valid" at once and never sent.
+- Official logo (rule of Louis 2026-12-05): forbidden, no logo. https://www.davisinstruments.com/pages/davis-instruments-logo-permissions-and-guidelines: "We allow use of the Davis logo by express permission only" (written permission from hello@davisinstruments.com; only resellers and press are exempt). Owner read there (trademark list and guidelines): Davis Instruments Corp.
 
 ## Ideas
 

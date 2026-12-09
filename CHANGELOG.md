@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Trademark notice for Davis Instruments (docs only, no logo on the cover)
+
 ## [0.1.4] - 2026-12-04
 
 ### Security

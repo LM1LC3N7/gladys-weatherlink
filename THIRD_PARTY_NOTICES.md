@@ -82,3 +82,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
+
+## Trademarks
+
+Davis, Vantage Pro2, Vantage Vue, WeatherLink and AirLink, and the Davis logo, are trademarks of Davis Instruments Corp. This integration is unofficial and is not affiliated with Davis Instruments Corp., nor endorsed or sponsored by it.
